@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fanantenana | IA, IoT, Automatisation & Cybersécurité</title>
-    <meta name="description" content="Portfolio de Fanantenana SOLOFOTIANA, Master 2 IA (parcours Objets Connectés & Cybersécurité), ENI Fianarantsoa. Projets en IA, IoT, automatisation, cybersécurité et systèmes & réseaux.">
+    <meta name="description" content="Portfolio de Fanantenana SOLOFOTIANA, Master 2 IA (parcours Objets Connectés & Cybersécurité), ENI Fianarantsoa. Projets en IA (LLM), IoT, automatisation (n8n), cybersécurité et systèmes & réseaux.">
     <meta property="og:title" content="Fanantenana SOLOFOTIANA | IA, IoT & Cybersécurité">
     <meta property="og:description" content="Conception de solutions intelligentes : IA, IoT, automatisation, cybersécurité.">
     <meta property="og:type" content="website">
@@ -65,9 +65,9 @@
         <section id="specialites" class="section">
             <h2 class="section-title">Mes spécialités</h2>
             <div class="spec-grid">
-                <div class="spec-card"><i class="fa-solid fa-brain"></i><h3>Intelligence Artificielle</h3><p>Reconnaissance faciale (OpenCV), analyse de données (KNIME), assistants éducatifs et optimisation par IA.</p></div>
-                <div class="spec-card"><i class="fa-solid fa-gears"></i><h3>Automatisation</h3><p>Automatisation de processus, d'audits de sécurité et de systèmes physiques (pompage, énergie, paiement).</p></div>
-                <div class="spec-card"><i class="fa-solid fa-microchip"></i><h3>IoT & Systèmes embarqués</h3><p>ESP32, Arduino, MQTT/HTTP/RTSP, GPS, applications web et mobiles connectées aux capteurs.</p></div>
+                <div class="spec-card"><i class="fa-solid fa-brain"></i><h3>Intelligence Artificielle</h3><p>Reconnaissance faciale (OpenCV), analyse de données (KNIME), LLM (Groq) pour l'analyse d'anomalies, assistants éducatifs et optimisation par IA.</p></div>
+                <div class="spec-card"><i class="fa-solid fa-gears"></i><h3>Automatisation</h3><p>Workflows n8n, alertes automatiques (Telegram, e-mail), automatisation de processus, d'audits de sécurité et de systèmes physiques (pompage, énergie, paiement).</p></div>
+                <div class="spec-card"><i class="fa-solid fa-microchip"></i><h3>IoT & Systèmes embarqués</h3><p>ESP32, Arduino, MQTT/HTTP/RTSP, GPS, Cloudinary, applications web et mobiles connectées aux capteurs.</p></div>
                 <div class="spec-card"><i class="fa-solid fa-shield-halved"></i><h3>Cybersécurité</h3><p>Évaluation des risques, vulnérabilités, sécurité Wi-Fi et réseau, sécurité IoT, audit et rapports.</p></div>
                 <div class="spec-card"><i class="fa-solid fa-network-wired"></i><h3>Systèmes & Réseaux</h3><p>Linux (Kali/Ubuntu), Windows Server, virtualisation, Docker/Kubernetes et pipelines CI/CD.</p></div>
             </div>
@@ -83,6 +83,22 @@
                 <button class="filter-btn" data-filter="cyber">Cybersécurité</button>
             </div>
             <div class="projects-grid" id="projects-grid">
+            <article class="project-card" data-cat="ia auto iot">
+                <div class="card-media">
+                    <img src="images/n8n_workflow.jpg"
+                        alt="Workflow n8n avec LLM Groq, alertes Telegram et e-mail" class="real-img" loading="lazy">
+                    <div class="media-overlay"><i class="fa-solid fa-robot float-anim pulse-anim"></i></div>
+                </div>
+                <div class="project-info">
+                    <h3>Intégration de workflows n8n et d'un LLM (Groq) dans une application web : alertes automatiques et notifications par Telegram et e-mail</h3>
+                    <p>Application web FastAPI connectée à un workflow n8n et à un LLM (Groq) : les données sont surveillées automatiquement, les anomalies sont analysées par l'IA, enregistrées, puis notifiées par Telegram et e-mail.</p>
+                    <div class="tags"><span>n8n</span><span>LLM Groq</span><span>FastAPI</span><span>Telegram</span><span>E-mail</span></div>
+                    <!-- TODO : remplacer par le lien du dépôt GitHub de ce projet -->
+                    <a href="https://github.com/fanantenana1" target="_blank" rel="noopener"
+                        class="project-link">Voir sur GitHub <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
             <article class="project-card" data-cat="ia">
                 <div class="card-media">
                     <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=600&q=80"
@@ -241,17 +257,20 @@
         <section id="skills" class="section">
             <h2 class="section-title">Compétences techniques</h2>
             <div class="skills-grid">
-                <div class="skill-category"><h3><i class="fa-solid fa-brain"></i> IA & Data</h3><ul><li>Python</li><li>OpenCV (vision par ordinateur),...</li><li>KNIME (Data Science)</li><li>MongoDB, PostgreSQL, MySQL / SQLite</li></ul></div>
-                <div class="skill-category"><h3><i class="fa-solid fa-microchip"></i> IoT & Embarqué</h3><ul><li>ESP32 / Arduino</li><li>MQTT, HTTP, RTSP</li><li>C / C++</li><li>Capteurs, GPS, NFC</li></ul></div>
-                <div class="skill-category"><h3><i class="fa-solid fa-shield-halved"></i> Cybersécurité</h3><ul><li>Sécurité réseaux et systèmes</li><li>Sécurité IoT</li><li>Audit & gestion des vulnérabilités</li><li>Kali Linux</li></ul></div>
-                <div class="skill-category"><h3><i class="fa-solid fa-code"></i> Développement</h3><ul><li>JavaScript-TypeScript / React / Next.js / HTML5 / CSS3</li><li>FastAPI / API REST</li><li>Java, Python, C++, C</li><li>Figma / Adobe XD / Adobe PS,...</li></ul></div>
+                <div class="skill-category"><h3><i class="fa-solid fa-brain"></i> IA & Data</h3><ul><li>Python</li><li>OpenCV (vision par ordinateur),...</li><li>KNIME (Data Science)</li><li>LLM (Groq), prompt engineering</li><li>MongoDB, PostgreSQL, MySQL / SQLite</li></ul></div>
+                <div class="skill-category"><h3><i class="fa-solid fa-microchip"></i> IoT & Embarqué</h3><ul><li>ESP32 / Arduino</li><li>MQTT, HTTP, RTSP</li><li>C / C++</li><li>Capteurs, GPS, NFC</li><li>Cloudinary (stockage cloud)</li></ul></div>
+                <div class="skill-category"><h3><i class="fa-solid fa-shield-halved"></i> Cybersécurité</h3><ul><li>Sécurité réseaux</li><li>Sécurité systèmes</li><li>Sécurité IoT</li><li>Audit & gestion des vulnérabilités</li><li>Kali Linux</li></ul></div>
+                <div class="skill-category"><h3><i class="fa-solid fa-code"></i> Développement</h3><ul><li>JavaScript-TypeScript / React / Next.js / HTML5 / CSS3</li><li>FastAPI / API REST</li><li>Webhooks & intégrations d'API</li><li>Java, Python, C++, C</li><li>Figma / Adobe XD / Adobe PS,...</li></ul></div>
                 <div class="skill-category"><h3><i class="fa-solid fa-network-wired"></i> Systèmes & Réseaux</h3><ul><li>Linux, Windows Server</li><li>VMware, VirtualBox</li><li>Docker, Kubernetes</li></ul></div>
-                <div class="skill-category"><h3><i class="fa-solid fa-diagram-project"></i> DevOps & Méthodes</h3><ul><li>Git / GitHub / GitLab</li><li>Jenkins, SonarQube, CI/CD</li><li>Agile / Scrum</li><li>Documentation & gestion de projet</li></ul></div>
+                <div class="skill-category"><h3><i class="fa-solid fa-diagram-project"></i> DevOps & Méthodes</h3><ul><li>Git / GitHub / GitLab</li><li>Jenkins, SonarQube, CI/CD</li><li>n8n (workflows d'automatisation)</li><li>Agile / Scrum</li><li>Documentation & gestion de projet</li></ul></div>
+                <div class="skill-category"><h3><i class="fa-solid fa-language"></i> Langues</h3><ul><li>Malagasy</li><li>Français</li><li>Anglais</li></ul></div>
+                <div class="skill-category"><h3><i class="fa-solid fa-user-check"></i> Qualités & centres d'intérêt</h3><ul><li>Travail en équipe</li><li>Sens des responsabilités</li><li>Méthodique & organisé</li><li>Sport, musique & cinéma, voyages</li></ul></div>
             </div>
         </section>
 
         <section id="experiences" class="section">
             <h2 class="section-title">Parcours</h2>
+            <p class="hero-desc">Étudiant en Master 2 Intelligence Artificielle – Objets Connectés et Cybersécurité, avec des compétences en développement web, mobile et logiciel, en analyse de données et en sécurisation des systèmes. Expérience dans la conception et la réalisation de solutions numériques et intelligentes, ainsi que dans l'automatisation de processus. Candidat motivé et créatif, prêt à contribuer à des projets innovants et à accompagner la transformation numérique.</p>
             <div class="about-grid">
                 <div class="education-card">
                     <h3><i class="fa-solid fa-briefcase"></i> Expériences</h3>
@@ -265,10 +284,12 @@
                 <div class="education-card">
                     <h3><i class="fa-solid fa-graduation-cap"></i> Formation & certifications</h3>
                     <div class="timeline">
-                        <div class="timeline-item"><span class="year">2025 – 2026</span><h4>Master Professionnel 2 – IA, parcours OCC</h4><p><strong>École Nationale d'Informatique (ENI)</strong>, Université de Fianarantsoa.</p></div>
+                        <div class="timeline-item"><span class="year">2025 – 2026 (en cours)</span><h4>Master Professionnel 2 – IA, parcours OCC</h4><p><strong>École Nationale d'Informatique (ENI)</strong>, Université de Fianarantsoa.</p></div>
                         <div class="timeline-item"><span class="year">Juin – Juil. 2025</span><h4>Data Science avec KNIME</h4><p>ONG IDEA Academy & ENI.</p></div>
                         <div class="timeline-item"><span class="year">2023 – 2024</span><h4>Licence EA2I</h4><p>Électronique Appliquée & Informatique Industrielle, Faculté des Sciences, Université de Fianarantsoa.</p></div>
-                        <div class="timeline-item"><span class="year">2018 et 2017</span><h4>Baccalauréat Série D et A2</h4></div>
+                        <div class="timeline-item"><span class="year">2018</span><h4>Baccalauréat Série D</h4><p>LP2A Ambondromisotra.</p></div>
+                        <div class="timeline-item"><span class="year">2017</span><h4>Baccalauréat Série A2</h4><p>LP2A Ambondromisotra.</p></div>
+                        <div class="timeline-item"><span class="year">Avril 2021</span><h4>Certification Informatique Bureautique Plus</h4></div>
                     </div>
                 </div>
             </div>
@@ -278,11 +299,11 @@
             <h2 class="section-title">Travaillons ensemble</h2>
             <p class="hero-desc">Je recherche un stage de fin d'études ou un premier poste en IA, IoT, automatisation ou cybersécurité. Écrivez-moi !</p>
             <div class="contact-grid">
-                <a href="mailto:tianafanantenanal@gmail.com" class="contact-card"><i class="fa-solid fa-envelope"></i><h3>Email</h3><p>tianafanantenanal@gmail.com</p></a>
+                <a href="mailto:tianafanantenana1@gmail.com" class="contact-card"><i class="fa-solid fa-envelope"></i><h3>Email</h3><p>tianafanantenana1@gmail.com</p></a>
                 <a href="tel:+261346488885" class="contact-card"><i class="fa-solid fa-phone"></i><h3>Téléphone</h3><p>+261 34 64 888 85</p></a>
                 <a href="https://github.com/fanantenana1" target="_blank" rel="noopener" class="contact-card"><i class="fa-brands fa-github"></i><h3>GitHub</h3><p>github.com/fanantenana1</p></a>
                 <!-- <a href="https://www.linkedin.com/in/VOTRE-PROFIL" target="_blank" rel="noopener" class="contact-card"><i class="fa-brands fa-linkedin"></i><h3>LinkedIn</h3><p>Mon profil</p></a> -->
-                <div class="contact-card"><i class="fa-solid fa-location-dot"></i><h3>Localisation</h3><p>Madagascar</p></div>
+                <div class="contact-card"><i class="fa-solid fa-location-dot"></i><h3>Localisation</h3><p>Merimanjaka, Antananarivo, Madagascar</p></div>
             </div>
         </section>
     </main>
