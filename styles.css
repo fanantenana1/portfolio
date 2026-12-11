@@ -864,3 +864,26 @@ footer {
 .tags span{margin:0 .4rem .4rem 0;display:inline-block}
 .contact-cta{margin-top:2.5rem;display:flex;gap:1rem;flex-wrap:wrap}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Niveaux de compétence (comme dans le CV) */
+.skill-category li.has-lvl{display:flex;justify-content:space-between;align-items:center;gap:.8rem}
+.skill-category li.has-lvl>span:first-child{min-width:0}
+.lvl{display:inline-flex;gap:4px;flex-shrink:0}
+.lvl i{display:block;width:9px;height:9px;border-radius:50%;background:rgba(139,92,246,.25)}
+.lvl i.on{background:var(--light-purple)}
+.lvl i.half{background:linear-gradient(90deg,var(--light-purple) 50%,rgba(139,92,246,.25) 50%)}
+.skill-category li strong,.spec-card p strong,.timeline-item p strong{color:var(--text-main);font-weight:600}
+.spec-card p{line-height:1.55}
+
+/* Spécialités : 3 + 2 cartes équilibrées */
+@media (min-width: 981px){
+  .spec-grid{grid-template-columns:repeat(6,1fr)}
+  .spec-grid .spec-card{grid-column:span 2}
+  .spec-grid .spec-card:nth-child(n+4){grid-column:span 3}
+}
+@media (min-width: 561px) and (max-width: 980px){
+  .spec-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width: 560px){
+  .spec-grid{grid-template-columns:1fr}
+}
