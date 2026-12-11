@@ -952,3 +952,12 @@ footer {
 .spec-grid .kv-list .sep{color:var(--accent-purple);font-weight:700;margin:0 .05rem}
 .spec-grid .kv-list .sep.dot{font-size:.7rem;opacity:.8}
 @media (max-width:560px){.spec-grid .kv-list li{grid-template-columns:1fr}}
+
+/* Spécialités : colonne des rubriques ajustée au plus long libellé, petit espace après les deux-points */
+.spec-body{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:.55rem;row-gap:.6rem;align-items:center}
+.spec-line{display:contents}
+.spec-key::after{content:' :'}
+@media (max-width:700px){
+  .spec-body{display:flex;flex-direction:column;gap:.55rem}
+  .spec-line{display:grid;grid-template-columns:1fr;gap:.3rem}
+}
