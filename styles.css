@@ -887,3 +887,24 @@ footer {
 @media (max-width: 560px){
   .spec-grid{grid-template-columns:1fr}
 }
+
+/* Listes hiérarchiques : niveau 1 (puce ronde, accent) / niveau 2 (tiret, plus petit, atténué) */
+.tree,.tree ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.tree{gap:.45rem;text-align:left}
+.tree>li{position:relative;padding-left:1.1rem;font-size:.9rem;line-height:1.4}
+.tree>li::before{content:'•';position:absolute;left:0;top:0;color:var(--accent-purple);font-weight:700}
+.tree .lbl{color:var(--text-main);font-weight:600}
+.tree>li>ul{margin-top:.25rem;gap:.15rem}
+.tree>li>ul>li{position:relative;padding-left:1.1rem;font-size:.82rem;font-weight:400;color:var(--text-muted);line-height:1.35}
+.tree>li>ul>li::before{content:'–';position:absolute;left:0;color:var(--light-purple)}
+.skill-category .tree>li::before,.spec-card .tree>li::before,.project-info .tree>li::before{content:'•';left:0}
+.skill-category .tree>li>ul>li::before,.spec-card .tree>li>ul>li::before,.project-info .tree>li>ul>li::before{content:'–';left:0}
+.spec-card .tree{margin-top:.6rem}
+.list-label{font-size:.7rem!important;text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--light-purple)!important;margin:.2rem 0 .5rem!important}
+.project-info .tree{margin-bottom:1.1rem}
+.project-info .tree>li{font-size:.85rem}
+.project-info .tree>li>ul>li{font-size:.78rem}
+.project-info>p{flex-grow:0}
+.project-info>.list-label{flex-grow:0}
+.project-info>.tree{flex-grow:1;align-content:flex-start}
+.project-info>p:not(.list-label){margin-bottom:.9rem}
