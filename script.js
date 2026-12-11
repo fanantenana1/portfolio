@@ -6,11 +6,13 @@ const themes = [
 ];
 let currentThemeIndex = 0;
 try { currentThemeIndex = Math.max(0, themes.findIndex(t => t.id === localStorage.getItem('theme'))); } catch (e) {}
+let starsMaterial;
+let lineMaterial;
 
 function applyTheme(i) {
     const t = themes[i];
     body.setAttribute('data-theme', t.id);
-    if (typeof starsMaterial !== 'undefined') {
+    if (starsMaterial && lineMaterial) {
         starsMaterial.color.setHex(t.starColor);
         lineMaterial.color.setHex(t.lineColor);
     }
@@ -20,6 +22,27 @@ document.getElementById('theme-toggle')?.addEventListener('click', () => {
     currentThemeIndex = (currentThemeIndex + 1) % themes.length;
     applyTheme(currentThemeIndex);
 });
+
+// Menu mobile et filtres : ces interactions doivent fonctionner même sans WebGL.
+const mobileMenu = document.getElementById('mobile-menu');
+const navLinks = document.getElementById('nav-links');
+
+if (mobileMenu && navLinks) {
+    mobileMenu.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('active')));
+}
+
+const grid = document.getElementById('projects-grid');
+if (grid) {
+    document.querySelectorAll('.filter-btn').forEach(btn => btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        grid.querySelectorAll('.project-card').forEach(c => { c.hidden = !(f === 'all' || c.dataset.cat.split(' ').includes(f)); });
+    }));
+}
 
 // --- 2. SCÈNE THREE.JS : ESPACE, NEURONES, ÉTOILES ET CODE ---
 const canvas = document.getElementById('bg-3d');
@@ -45,7 +68,7 @@ for (let i = 0; i < starsCount * 3; i += 3) {
 
 starsGeometry.setAttribute('position', new THREE.BufferAttribute(starsPositions, 3));
 
-const starsMaterial = new THREE.PointsMaterial({
+starsMaterial = new THREE.PointsMaterial({
     color: themes[currentThemeIndex].starColor,
     size: 0.6,
     transparent: true,
@@ -57,7 +80,7 @@ const starField = new THREE.Points(starsGeometry, starsMaterial);
 scene.add(starField);
 
 // --- FILAMENTS EN FORME DE RÉSEAU DE NEURONES (Nombre réduit à 8) ---
-const lineMaterial = new THREE.LineBasicMaterial({
+lineMaterial = new THREE.LineBasicMaterial({
     color: themes[currentThemeIndex].lineColor,
     transparent: true,
     opacity: 0.06 // Lignes discrètes en arrière-plan
@@ -192,24 +215,3 @@ window.addEventListener('resize', () => {
     camera.updateProjectionMatrix();
     renderer.setSize(window.innerWidth, window.innerHeight);
 });
-
-// Menu Mobile Toggle
-const mobileMenu = document.getElementById('mobile-menu');
-const navLinks = document.getElementById('nav-links');
-
-if (mobileMenu) {
-    mobileMenu.addEventListener('click', () => {
-        navLinks.classList.toggle('active');
-    });
-    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('active')));
-}
-
-
-// --- 3. Filtres des projets par spécialité ---
-const grid = document.getElementById('projects-grid');
-document.querySelectorAll('.filter-btn').forEach(btn => btn.addEventListener('click', () => {
-    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    const f = btn.dataset.filter;
-    grid.querySelectorAll('.project-card').forEach(c => { c.hidden = !(f === 'all' || c.dataset.cat.split(' ').includes(f)); });
-}));

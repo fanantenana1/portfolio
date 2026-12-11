@@ -817,6 +817,9 @@ footer {
         height: 260px;
     }
 
+}
+
+@media (max-width: 900px) {
     .menu-toggle {
         display: block;
     }
@@ -874,15 +877,16 @@ footer {
 
 /* Spécialités : 3 + 2 cartes équilibrées */
 @media (min-width: 981px){
-  .spec-grid{grid-template-columns:repeat(6,1fr)}
+  .spec-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
   .spec-grid .spec-card{grid-column:span 2}
   .spec-grid .spec-card:nth-child(n+4){grid-column:span 3}
 }
 @media (min-width: 561px) and (max-width: 980px){
-  .spec-grid{grid-template-columns:repeat(2,1fr)}
+  .spec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width: 560px){
-  .spec-grid{grid-template-columns:1fr}
+  .about-grid,.skills-grid,.exp-grid,.projects-grid,.contact-grid{grid-template-columns:minmax(0,1fr);gap:1.25rem}
+  .spec-grid{grid-template-columns:minmax(0,1fr)}
 }
 
 /* Listes hiérarchiques : niveau 1 (puce ronde, accent) / niveau 2 (tiret, plus petit, atténué) */
