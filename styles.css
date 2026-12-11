@@ -899,7 +899,7 @@ footer {
 .spec-card .tree{margin-top:.6rem}
 .list-label{font-size:.7rem!important;text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--light-purple)!important;margin:.2rem 0 .5rem!important}
 .project-info .tree{flex-direction:row;flex-wrap:wrap;gap:.25rem .5rem;margin-bottom:1.1rem}
-.project-info .tree>li{display:inline-flex;align-items:baseline;font-size:.85rem;padding-left:0}
+.project-info .tree>li{display:inline-flex;align-items:baseline;gap:.25rem;font-size:.85rem;padding-left:0}
 .project-info .tree>li::before{content:none}
 .project-info .tree>li+li::before{content:'-';position:static;color:var(--light-purple);margin-right:.25rem}
 .project-info .tree>li>ul{flex-direction:row;flex-wrap:wrap;gap:0;margin:0}
