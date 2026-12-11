@@ -60,7 +60,7 @@ scene.add(starField);
 const lineMaterial = new THREE.LineBasicMaterial({
     color: themes[currentThemeIndex].lineColor,
     transparent: true,
-    opacity: 0.2 // Opacité légère
+    opacity: 0.06 // Lignes discrètes en arrière-plan
 });
 
 const linesGroup = new THREE.Group();
