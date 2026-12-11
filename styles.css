@@ -898,12 +898,17 @@ footer {
 .skill-category .tree>li>ul>li::before,.spec-card .tree>li>ul>li::before,.project-info .tree>li>ul>li::before{content:'–';left:0}
 .spec-card .tree{margin-top:.6rem}
 .list-label{font-size:.7rem!important;text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--light-purple)!important;margin:.2rem 0 .5rem!important}
-.project-info .tree{margin-bottom:1.1rem}
-.project-info .tree>li{font-size:.85rem}
-.project-info .tree>li>ul>li{font-size:.78rem}
+.project-info .tree{flex-direction:row;flex-wrap:wrap;gap:.25rem .5rem;margin-bottom:1.1rem}
+.project-info .tree>li{display:inline-flex;align-items:baseline;font-size:.85rem;padding-left:0}
+.project-info .tree>li::before{content:none}
+.project-info .tree>li+li::before{content:'-';position:static;color:var(--light-purple);margin-right:.25rem}
+.project-info .tree>li>ul{flex-direction:row;flex-wrap:wrap;gap:0;margin:0}
+.project-info .tree>li>ul>li{display:inline;font-size:.78rem;padding-left:0}
+.project-info .tree>li>ul>li::before{content:none}
+.project-info .tree>li>ul>li+li::before{content:'-';position:static;color:var(--light-purple);margin:0 .3rem}
 .project-info>p{flex-grow:0}
 .project-info>.list-label{flex-grow:0}
-.project-info>.tree{flex-grow:1;align-content:flex-start}
+.project-info>.tree{flex-grow:0;align-content:flex-start}
 .project-info>p:not(.list-label){margin-bottom:.9rem}
 
 /* Spécialités : une ligne par rubrique, comme dans le CV (Rubrique : éléments) */
