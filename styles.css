@@ -908,3 +908,10 @@ footer {
 .project-info>.list-label{flex-grow:0}
 .project-info>.tree{flex-grow:1;align-content:flex-start}
 .project-info>p:not(.list-label){margin-bottom:.9rem}
+
+/* Spécialités : une ligne par rubrique, comme dans le CV (Rubrique : éléments) */
+.kv-list{list-style:none;margin:.7rem 0 0;padding:0;display:flex;flex-direction:column;gap:.55rem;text-align:left}
+.kv-list li{position:relative;padding-left:1.1rem;font-size:.88rem;line-height:1.45}
+.kv-list li::before{content:'•';position:absolute;left:0;top:0;color:var(--accent-purple);font-weight:700}
+.kv-list .k{color:var(--light-purple);font-weight:700}
+.kv-list .v{color:var(--text-muted)}
