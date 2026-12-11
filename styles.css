@@ -776,6 +776,18 @@ footer {
 
 /* --- ADAPTATION RESPONSIVE MOBILE --- */
 
+@media (max-width: 1000px) {
+    .hero-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
+    }
+
+    .hero-avatar {
+        justify-content: center;
+        order: -1;
+    }
+}
+
 @media (max-width: 768px) {
     .hero {
         padding-top: 130px !important;
@@ -819,7 +831,7 @@ footer {
 
 }
 
-@media (max-width: 900px) {
+@media (max-width: 960px) {
     .menu-toggle {
         display: block;
     }
