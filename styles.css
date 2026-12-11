@@ -704,35 +704,33 @@ body {
     flex-grow: 1;
 }
 
-.tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 1.2rem;
-}
-
-.tags span {
-    background: rgba(139, 92, 246, 0.12);
-    color: var(--light-purple);
-    padding: 0.25rem 0.65rem;
-    border-radius: 8px;
-    font-size: 0.75rem;
-    font-weight: 600;
-    border: 1px solid rgba(139, 92, 246, 0.2);
-}
-
 .project-link {
+    width: fit-content;
+    margin-top: auto;
+    padding: 0.55rem 0.85rem;
+    border: 1px solid var(--border-glow-1);
+    border-radius: 8px;
+    background: linear-gradient(135deg, rgba(99, 91, 255, 0.18), rgba(139, 92, 246, 0.12));
     color: var(--text-main);
     text-decoration: none;
     font-size: 0.88rem;
     font-weight: 700;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     gap: 0.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
 }
 
 .project-link:hover {
     color: var(--light-purple);
+    border-color: var(--light-purple);
+    box-shadow: 0 0 18px var(--border-glow-1);
+    transform: translateY(-2px);
+}
+
+.project-link:focus-visible {
+    outline: 2px solid var(--light-purple);
+    outline-offset: 3px;
 }
 
 .contact-card i {
@@ -861,7 +859,6 @@ footer {
 .project-card[hidden]{display:none}
 .card-media{position:relative}.media-fallback{height:100%;min-height:180px;display:grid;place-items:center;font-size:3rem;color:var(--light-purple);background:var(--card-inner-bg)}
 .featured-badge{position:absolute;top:10px;left:10px;font-size:.72rem;font-weight:700;padding:.25rem .7rem;border-radius:50px;background:rgba(0,0,0,.65);color:#fbbf24}
-.tags span{margin:0 .4rem .4rem 0;display:inline-block}
 .contact-cta{margin-top:2.5rem;display:flex;gap:1rem;flex-wrap:wrap}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
