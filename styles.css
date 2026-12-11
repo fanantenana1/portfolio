@@ -943,21 +943,8 @@ footer {
 }
 .chain{padding:6px 6px;margin:-6px -6px}
 
-/* ===== Spécialités (grille 3+2) : liste "Rubrique : valeurs", valeurs alignées après les deux-points, sans bordure ===== */
-.spec-grid .kv-list{margin:.8rem 0 0;gap:.6rem}
-.spec-grid .kv-list li{display:grid;grid-template-columns:var(--kw,7rem) 1fr;column-gap:.3rem;align-items:baseline;padding-left:1rem;font-size:.82rem;line-height:1.5}
-.spec-grid .kv-list .k{color:var(--light-purple);font-weight:700;white-space:nowrap}
-.spec-grid .kv-list .v{color:var(--text-main);font-weight:400;min-width:0}
-.spec-grid .kv-list .v .hl{color:var(--light-purple);font-weight:800}
-.spec-grid .kv-list .sep{color:var(--accent-purple);font-weight:700;margin:0 .05rem}
-.spec-grid .kv-list .sep.dot{font-size:.7rem;opacity:.8}
-@media (max-width:560px){.spec-grid .kv-list li{grid-template-columns:1fr}}
 
-/* Spécialités : colonne des rubriques ajustée au plus long libellé, petit espace après les deux-points */
-.spec-body{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:.55rem;row-gap:.6rem;align-items:center}
-.spec-line{display:contents}
-.spec-key::after{content:' :'}
-@media (max-width:700px){
-  .spec-body{display:flex;flex-direction:column;gap:.55rem}
-  .spec-line{display:grid;grid-template-columns:1fr;gap:.3rem}
-}
+
+/* Spécialités (grille 3+2) : "• Rubrique : valeurs", rubrique violette en gras, valeurs en gris sur la même ligne */
+.spec-grid .kv-list .sep{color:var(--accent-purple);font-weight:700;margin:0 .1rem}
+.spec-grid .kv-list .v .hl{color:var(--light-purple);font-weight:800}
